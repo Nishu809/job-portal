@@ -6,7 +6,7 @@ import Searchbar from './pages/Searchbar';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
 import Salary from './pages/Salary';
-import Form from './pages/form';
+import Form from './pages/Form';
 
 
 
