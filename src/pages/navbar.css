@@ -1,0 +1,48 @@
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+
+.navbar h3 {
+    font-weight: 600;
+    color: #3575E2;
+}
+
+.navbar-nav .nav-link {
+    color: #000;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #3575E2; 
+}
+
+
+.navbar .btn-primary {
+    background-color: #3575E2;
+    border-color: #3575E2;
+    transition: background-color 0.3s ease;
+}
+
+.navbar .btn-primary:hover {
+    background-color: #2856a0;
+    border-color: #2856a0;
+}
+
+.navbar .btn-outline-secondary {
+    border-color: #3575E2;
+    color: #3575E2;
+    transition: all 0.3s ease;
+}
+
+.navbar .btn-outline-secondary:hover {
+    background-color: #3575E2;
+    color: #fff;
+}
+
+
+.navbar-toggler {
+    border-color: #3575E2;
+}

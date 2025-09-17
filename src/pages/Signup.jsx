@@ -15,10 +15,10 @@ function Signup() {
     };
 
     return (
-        <div className="container m-8">
+        <div className="container my-5">
             <div className="row justify-content-center">
-                <div className="col-4">
-                    <form onSubmit={handleSubmit} className="p-4 border rounded shadow">
+                <div className="col-12 col-md-8 col-lg-5">
+                    <form onSubmit={handleSubmit} className="p-4 border rounded shadow bg-white">
                         <h2 className="text-center mb-4">Sign Up</h2>
 
                         <div className="mb-3">
@@ -60,14 +60,18 @@ function Signup() {
                             />
                         </div>
 
-                        <div className="text-center" >
-                            <button type="submit" className="btn text-white btn-lg"  style={{ backgroundColor: 'indigo' }}>
+                        <div className="text-center">
+                            <button
+                                type="submit"
+                                className="btn text-white btn-lg w-100"
+                                style={{ backgroundColor: "indigo" }}
+                            >
                                 Sign Up
                             </button>
                         </div>
                     </form>
 
-                    <p className="text-center m-3 ">
+                    <p className="text-center mt-3">
                         ©2023 JobPortal. All rights reserved.
                     </p>
                 </div>
