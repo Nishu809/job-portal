@@ -1,6 +1,6 @@
 import './App.css'
 import 'bootstrap/dist/css/bootstrap.css';
-import Navbar from './pages/navbar';
+import Navbar from './pages/Navbar';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Searchbar from './pages/Searchbar';
 import Login from './pages/Login';
